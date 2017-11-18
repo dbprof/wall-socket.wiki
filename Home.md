@@ -12,4 +12,4 @@ SMART ARDUINO BLUETOOTH WALL SOCKET
 * 1х Arduino Pro Mini ([https://ru.aliexpress.com/wholesale?catId=202001107&initiative_id=AS_20171118123838&SearchText=arduino+pro+mini](https://ru.aliexpress.com/wholesale?catId=202001107&initiative_id=AS_20171118123838&SearchText=arduino+pro+mini))
 5. Видео на YouTube: [https://youtu.be/rLt3hLLcgsI](https://youtu.be/rLt3hLLcgsI)
 6. Схема подключения миниатюрной версии:
-![Схема подключения](https://github.com/dbprof/wall-socket/blob/master/schema.png)
+![Схема подключения](https://github.com/dbprof/wall-socket/blob/master/schema2.png)
